@@ -1,6 +1,9 @@
-El reto es registrarse en [ la siguiente competencia en Kaggle](https://www.kaggle.com/c/sf-crime) y obtener el mejor score posible. Enviar el link de su  repositorio con el código más un screenshot de su score
-al correo robert.alonso.ac@gmail.com.
-
+El reto es registrarse en [ la siguiente competencia en Kaggle](https://www.kaggle.com/c/sf-crime) y obtener el mejor score posible.
 
 ![Kaggle](https://i.imgur.com/5cG5sxW.png)
 
+### Entrega tu reto
+
+Finalmente solo debes enviar el link de tu repositorio con la solución de este reto mediante el formulario que está disponible cuando te logueas en el [CoreUpgrade](https://www.hackspace.la).
+
+![Clic en Desarrollo Web](img/send-reto1.png)
