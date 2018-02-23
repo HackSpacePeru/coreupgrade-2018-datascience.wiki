@@ -6,4 +6,4 @@ El reto es registrarse en [ la siguiente competencia en Kaggle](https://www.kagg
 
 Finalmente solo debes enviar el link de tu repositorio con la solución de este reto mediante el formulario que está disponible cuando te logueas en el [CoreUpgrade](https://www.hackspace.la).
 
-![Clic en Data Science](./assets/datascience.jpg)
+![Clic en Data Science](https://github.com/HackSpacePeru/coreupgrade-2018-datascience/blob/master/assets/datascience.JPG)
